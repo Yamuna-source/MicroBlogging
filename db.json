@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Yamuna",
+      "password": "password",
+      "role": "blogger"
+    },
+    {
+      "id": "2",
+      "username": "Jyothi",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "username": "Jagan",
+      "password": "guest123",
+      "role": "blogger"
+    }
+  ],
+  "posts": [
+    {
+      "id": "dfe0",
+      "title": "Habits",
+      "content": "A blog (short for “weblog”) is an online journal or informational website run by an individual, group, or corporation that offers regularly updated content (blog post) about a topic. It presents information in reverse chronological order and it’s written in an informal or conversational style.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T05:50:43.136Z"
+    },
+    {
+      "id": "e138",
+      "title": "blog",
+      "content": "A blog (short for “weblog”) is an online journal or informational website run by an individual, group, or corporation that offers regularly updated content (blog post) about a topic. It presents information in reverse chronological order and it’s written in an informal or ",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T06:04:17.297Z"
+    },
+    {
+      "id": "7695",
+      "title": "My fitness ",
+      "content": "My Fitness Pal is an online platform that helps people lose weight. The site also offers a great set of mobile apps that allow users to keep track of their weight, exercise regularly, and more. The site also has a lively blog section where users can learn more about all things related to fitness.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T06:28:27.543Z"
+    },
+    {
+      "id": "4a96",
+      "title": "nerd fitness",
+      "content": "This site targets “nerds, misfits and mutants,” and helps them to get in shape through home workouts and private coaching. Nerd Fitness has 25 team members led by Jim Bathurst, an award-winning personal trainer. The site also comes with an educational blog where you can learn more about working out.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T06:57:24.951Z"
+    },
+    {
+      "id": "7ac8",
+      "title": "Banking",
+      "content": "Many people look for ways to expand their online presence and while one of the most popular strategies is launching a blog, not everyone knows what is a blog and how to start one.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T09:06:01.819Z"
+    },
+    {
+      "id": "14f1",
+      "title": "freak fitness",
+      "content": "When blogs first emerged around 1994, people used them mainly to share their personal lives, including their experiences and interests. Now, blogs have become an essential online marketing strategy for businesses and one of the most profitable career choices for individuals.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T10:03:34.936Z"
+    },
+    {
+      "id": "abe8",
+      "title": "low sweat fitness",
+      "content": "Created in 2014 by Katie Dunlop, LSF focuses on providing fitness services to women. The site also features an app with fitness plans, workout plans, and more. There’s also a blog section where you can read more about fitness, nutrition, and participate in the community of LSF members.",
+      "author": {
+        "id": "1",
+        "username": "Yamuna"
+      },
+      "createdAt": "2025-08-13T10:04:33.485Z"
+    }
+  ]
+}
